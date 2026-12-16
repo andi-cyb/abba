@@ -2,11 +2,11 @@
   "mcpServers": {
     "abaninja": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "<MCP-SERVER-PAKET-NOCH-NICHT-GEWAEHLT>"],
+      "command": "node",
+      "args": ["<ABSOLUTER-PFAD>/abaninja-mcp/dist/index.js"],
       "env": {
-        "ABANINJA_API_KEY": "${ABANINJA_API_KEY}",
-        "ABANINJA_ACCOUNT_UUID": "${ABANINJA_ACCOUNT_UUID}"
+        "ABANINJA_API_TOKEN": "${ABANINJA_API_TOKEN}",
+        "ABANINJA_MODE": "read"
       }
     }
   }

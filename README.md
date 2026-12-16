@@ -13,7 +13,8 @@ Privates Projekt-Repository für die Finanzplattform der cybovate AG auf Basis v
 |---|---|
 | `CLAUDE.md` | Verbindliche Projektprinzipien für Claude |
 | `.claude/settings.json` | Projekteinstellungen für Claude Code (noch ohne Plugins) |
-| `.mcp.json.example` | Vorlage für die AbaNinja-MCP-Anbindung (ohne Secrets) |
+| `.mcp.json.example` | Vorlage für die AbaNinja-MCP-Anbindung (ohne Secrets, nur lesend) |
+| `docs/mcp-bewertung.md` | Bewertung der AbaNinja-MCP-Server |
 | `docs/prinzipien.md` | Ziel, Architekturprinzipien, Rollen |
 | `docs/buchungsregeln.md` | Konten, Steuercodes, Buchungsregeln |
 | `docs/entscheidungen/` | Entscheidungsprotokoll (ein Dokument pro Entscheidung) |
