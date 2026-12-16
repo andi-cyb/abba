@@ -1,0 +1,13 @@
+# Secrets und lokale Konfiguration
+.env
+.env.*
+.mcp.json
+secrets/
+.claude/settings.local.json
+
+# Belege und Exporte gehören nicht ins Repository (Single Source = AbaNinja)
+*.pdf
+*.xlsx
+*.csv
+
+.DS_Store

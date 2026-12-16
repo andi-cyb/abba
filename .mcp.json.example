@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "abaninja": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "<MCP-SERVER-PAKET-NOCH-NICHT-GEWAEHLT>"],
+      "env": {
+        "ABANINJA_API_KEY": "${ABANINJA_API_KEY}",
+        "ABANINJA_ACCOUNT_UUID": "${ABANINJA_ACCOUNT_UUID}"
+      }
+    }
+  }
+}
