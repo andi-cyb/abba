@@ -21,6 +21,7 @@ Diese Regeln gelten für jede Arbeit in diesem Repository. Sprache: Deutsch (Sch
 - Anforderungen, Annahmen, offene Fragen, Testergebnisse und Entscheidungen in `docs/` nachvollziehbar dokumentieren. Neue Entscheidung = neue Datei in `docs/entscheidungen/`.
 - Vor jeder Buchungsliste den aktuellen Journal-Export von Andi abgleichen (die API liefert das Journal nicht).
 - Buchungsregeln: siehe `docs/buchungsregeln.md`.
+- AbaNinja-API (Basis-URL, Account-UUID, erprobte Aufrufe): siehe `docs/abaninja-api.md`.
 
 ## Daten und Sicherheit
 - **Niemals Secrets committen.** API-Schlüssel nur über Umgebungsvariablen. `.mcp.json` und `.env` sind in `.gitignore`.
